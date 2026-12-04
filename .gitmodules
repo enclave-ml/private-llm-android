@@ -1,0 +1,6 @@
+[submodule "libs/attested-model-delivery"]
+	path = libs/attested-model-delivery
+	url = https://github.com/enclave-ml/attested-model-delivery.git
+[submodule "libs/pvc-android"]
+	path = libs/pvc-android
+	url = https://github.com/enclave-ml/pvc-android.git
